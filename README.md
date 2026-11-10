@@ -27,7 +27,9 @@ There are no external scripts, analytics, or runtime dependencies. Navigation, p
 
 ## Content notes
 
-The portfolio focuses on financial analysis, reporting, and process improvement. StudioDiffusion and the bilingual flashcard app showcase additional technical work.
+The portfolio focuses on financial analysis, reporting, and process improvement. Roam (formerly Travel Ledger), StudioDiffusion, and the bilingual flashcard app showcase additional technical work.
+
+Roam links to the canonical `kawingtam/Roam` repository, the working app (email/password account required), and a public preview with invented sample data. Its ledger visual is conceptual, not an app screenshot. Feature descriptions follow the project's README, including the current limits of offline sync and real-device testing.
 
 The automation workflow and StudioDiffusion visuals are conceptual illustrations, not application screenshots or measured results. The flashcard is a small portfolio demonstration; the live-app link opens the actual application.
 
