@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kawingtam.roam",
+      "sha256_cert_fingerprints": [
+        "45:61:C0:EA:88:2E:11:70:64:EA:17:F4:5C:1B:E9:82:89:13:D0:95:70:78:69:B9:1B:E9:30:25:74:14:01:C2"
+      ]
+    }
+  }
+]
